@@ -1,0 +1,46 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Environment & Secrets ────────────────
+.env
+.env.local
+.env.*.local
+
+# ── ChromaDB / Vector Database ───────────
+medical_db/
+Backend/medical_db/
+**/medical_db/
+*.sqlite3
+*.sqlite
+*.db
+
+# ── Large Knowledge Files ─────────────────
+*.pdf
+Backend/*.pdf
+
+# ── Node / React ─────────────────────────
+node_modules/
+Frontend/node_modules/
+dist/
+build/
+
+# ── Uploads (temp files) ─────────────────
+temp_*
+*.tmp
+
+# ── IDE ──────────────────────────────────
+.vscode/settings.json
+.idea/
+
+# ── OS ───────────────────────────────────
+.DS_Store
+Thumbs.db
